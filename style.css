@@ -1,0 +1,31 @@
+* {
+    box-sizing: border-box;
+}
+
+body{
+
+margin:0;
+font-family:'Roboto', sans-serif;
+
+}
+
+.header{
+    background-color:#1F2937;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+.logo{
+    background-color:#1F2037;
+    color: #f9faf8;
+    font-size: 24px;
+    font-weight:bold;
+
+
+}
+.links{
+   ;
+}
